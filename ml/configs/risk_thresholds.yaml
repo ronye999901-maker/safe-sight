@@ -1,0 +1,39 @@
+# SafeSight Surrogate Safety Metrics & Risk Thresholds
+version: "1.0"
+
+thresholds:
+  ttc: # Time-to-Collision in seconds
+    critical: 1.5
+    high: 2.5
+    medium: 4.0
+  pet: # Post-Encroachment Time in seconds
+    critical: 1.0
+    high: 2.0
+    medium: 3.5
+  closing_speed_mps: # Minimum closing speed to consider active collision path
+    min_threshold: 1.0
+  deceleration_mps2: # Emergency braking threshold
+    hard_braking: 4.0
+    extreme_braking: 6.5
+
+risk_levels:
+  CRITICAL:
+    min_score: 0.80
+    max_score: 1.00
+    alert_required: true
+    action: "IMMEDIATE_COLLISION_WARNING"
+  HIGH:
+    min_score: 0.60
+    max_score: 0.79
+    alert_required: true
+    action: "NEAR_MISS_ADVISORY"
+  MEDIUM:
+    min_score: 0.35
+    max_score: 0.59
+    alert_required: false
+    action: "CAUTION_MONITORING"
+  LOW:
+    min_score: 0.00
+    max_score: 0.34
+    alert_required: false
+    action: "NORMAL_FLOW"

@@ -1,0 +1,3 @@
+"""
+SafeSight Backend Root Package
+"""

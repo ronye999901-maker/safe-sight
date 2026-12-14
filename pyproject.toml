@@ -1,0 +1,14 @@
+[project]
+name = "safe-sight"
+version = "1.0.0"
+description = "AI-Based Traffic Near-Miss Prediction & Risk Mapping System"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "backend", "ml"]
+
+[tool.pyright]
+include = [".", "backend", "ml", "tests", "scripts"]
+extraPaths = ["backend", "ml", "."]

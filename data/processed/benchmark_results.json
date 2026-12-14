@@ -1,0 +1,32 @@
+[
+  {
+    "model_name": "Heuristic Surrogate (TTC/PET Threshold)",
+    "accuracy": 0.98,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "auc_roc": 0.5,
+    "avg_ttc_error": 9.039,
+    "latency_ms": 1.2
+  },
+  {
+    "model_name": "SafeSight Bi-LSTM Temporal Predictor",
+    "accuracy": 0.81,
+    "precision": 0.029,
+    "recall": 0.256,
+    "f1_score": 0.051,
+    "auc_roc": 0.587,
+    "avg_ttc_error": 8.996,
+    "latency_ms": 14.2
+  },
+  {
+    "model_name": "SafeSight Spatial-Temporal Transformer",
+    "accuracy": 0.534,
+    "precision": 0.027,
+    "recall": 0.628,
+    "f1_score": 0.052,
+    "auc_roc": 0.566,
+    "avg_ttc_error": 9.315,
+    "latency_ms": 21.0
+  }
+]
